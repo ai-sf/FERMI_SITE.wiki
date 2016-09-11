@@ -1,7 +1,7 @@
 # Welcome to the FERMI SITE wiki!
 Qui ci saranno informazioni per procedere con lo sviluppo.
 
-Giusto dei suggerimenti per iniziare a lavorare, per lavorare in locale e far andare il codice php, mysql etc in locale consiglio l'utilizzo di [xampp](https://www.apachefriends.org/it/index.html), scaricatelo eseguite:
+Giusto dei suggerimenti per iniziare a lavorare, per lavorare in locale e far andare il codice php, mysql etc consiglio l'utilizzo di [xampp](https://www.apachefriends.org/it/index.html), scaricatelo eseguite:
 
 `chmod +x xampp-linux-version-installer.run 
 ./xampp-linux-version-installer.run `
