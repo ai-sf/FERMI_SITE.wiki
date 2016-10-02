@@ -6,6 +6,7 @@ Lista delle cose da fare e come farle:
 [link](http://www.hongkiat.com/blog/javascript-libraries-for-interactive-maps/) (step rimandato per ora)
 - Bisogna scrivere qualche testo di benvenuto, qualcuno su di noi, sul progetto etc (direi fatto)
 - Qualcuno si può occupare della grafica in parallelo a tutti i lavori (working in progress)
+- Da aggiungere i filtri alla pagina _search.php_ e le traduzioni in _lang/it.php_
 
 ## Secondo step: backend
 - Funzione ajax per la richiesta al database
